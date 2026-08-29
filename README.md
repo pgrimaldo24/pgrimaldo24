@@ -20,7 +20,6 @@
 - ⚙️ Me especializo en dos stacks: **Java (Spring Boot, Spring Cloud, Quarkus, Kafka)** y **.NET (Core, Angular, React)**.
 - 🤖 Uso Claude y Cursor AI en mi flujo de trabajo diario para acelerar desarrollo, refactorización y documentación.
 - 📫 Contáctame: pierr_grimaldo@hotmail.com
-- 🌐 Mi portafolio: *(agrega aquí el link cuando despliegues tu landing en Vercel)*
 
 ---
 
@@ -52,9 +51,3 @@
 
 ---
 
-### 📊 Estadísticas de GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=pgrimaldo24&show_icons=true&theme=default&hide_title=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pgrimaldo24&layout=compact" height="165" />
-</p>
