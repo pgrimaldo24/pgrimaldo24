@@ -8,7 +8,6 @@
   <a href="https://stackoverflow.com/users/19746248/pierr-antony-grimaldo-vidalon" target="_blank">
     <img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/github/followers/pgrimaldo24?label=followers&style=for-the-badge" />
 </p>
 
 ---
